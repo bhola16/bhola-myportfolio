@@ -1,11 +1,11 @@
 "use client";
 
-import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
+import { personalInfo } from "@/data/portfolio";
 import { useTheme } from "@teispace/next-themes";
+import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { personalInfo } from "@/data/portfolio";
 
 import {
   useEffect,

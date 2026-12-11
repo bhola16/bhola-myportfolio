@@ -174,7 +174,22 @@ export default function Hero() {
           <motion.div
             variants={fadeUp}
             transition={{ duration: 0.7 }}
-            className="mt-9 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+            className="mt-9 flex flex-wrap  items-center justify-center gap-5 lg:justify-start">
+            
+            
+            <Link
+              href={personalInfo.ac_cv}
+              download
+              className="group inline-flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all duration-300 hover:-translate-y-1 hover:from-emerald-700 hover:to-teal-700 hover:shadow-xl hover:shadow-emerald-600/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2">
+              <Download
+                size={17}
+                className="transition-transform duration-300 group-hover:-translate-y-1"
+              />
+              Academic CV
+            </Link>
+
+            
+
             <Link
               href={personalInfo.resume}
               download
@@ -183,7 +198,7 @@ export default function Hero() {
                 size={17}
                 className="transition-transform duration-300 group-hover:-translate-y-1"
               />
-              Download CV
+              Professional Resume
             </Link>
 
             <Link
@@ -314,13 +329,13 @@ export default function Hero() {
 
                 {/* CV Information */}
                 <div className="flex min-w-0 flex-col">
-                  <span className="whitespace-nowrap text-[11px] font-bold text-slate-800 sm:text-sm dark:text-white">
-                    Download CV
+                  <span className="whitespace-nowrap text-[16px] font-bold text-slate-800 sm:text-md dark:text-white">
+                    My Resume
                   </span>
 
-                  <span className="mt-0.5 text-[8px] font-medium tracking-wide text-slate-500 sm:text-[10px] dark:text-slate-400">
+                  {/* <span className="mt-0.5 text-[8px] font-medium tracking-wide text-slate-500 sm:text-[10px] dark:text-slate-400">
                     PDF DOCUMENT
-                  </span>
+                  </span> */}
                 </div>
 
                 {/* Arrow */}

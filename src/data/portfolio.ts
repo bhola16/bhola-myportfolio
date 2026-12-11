@@ -8,6 +8,7 @@ export const personalInfo = {
   phone: "+8801934392790",
   profileImage: "/profile/Bholanath_Bala.jpg",
   resume: "/resume/Bholanath_Bala_Resume.pdf",
+  ac_cv: "/resume/Bholanath_Bala_Academic_CV.pdf",
 
   socialLinks: {
     github: "https://github.com/bhola16",
@@ -205,6 +206,31 @@ export const projects: Project[] = [
     ],
     liveLink: "https://fitlogbhola.vercel.app/",
     githubLink: "https://github.com/bhola16/FitLog-Bhola",
+  },
+  {
+    slug: "inforisen-task",
+    title: "Inforisen Company - SMM Panel",
+    category: "Frontend Development",
+
+    challenges: [
+      "Recreating the provided Figma design with pixel-perfect accuracy",
+      "Building a fully responsive landing page for desktop, tablet, and mobile devices",
+      "Implementing interactive components and smooth animations",
+      "Creating reusable UI components for consistent design and maintainability",
+      "Matching the original design's gradients, shadows, spacing, and typography",
+      "Deploying the application successfully using Vercel",
+    ],
+
+    futureImprovements: [
+      "Integrate backend APIs for dynamic content management",
+      "Implement user authentication and account management",
+      "Add interactive service browsing and order management",
+      "Improve accessibility and overall user experience",
+      "Optimize performance and loading speed",
+    ],
+
+    liveLink: "https://inforisen-task-lime.vercel.app/",
+    githubLink: "https://github.com/bhola16/inforisen-frontend",
   },
 ];
 
