@@ -189,7 +189,7 @@ export const projects: Project[] = [
   {
     slug: "fitlog",
     title: "FitLog",
-    category: "Web Development",
+    category: "Frontend Development",
 
     challenges: [
       "Structuring a maintainable application using Next.js and React",
