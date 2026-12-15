@@ -6,7 +6,7 @@ export const personalInfo = {
   location: "Khulna, Bangladesh",
   email: "ku.bhola16@gmail.com",
   phone: "+8801934392790",
-  profileImage: "/profile/Bholanath_Bala.jpg",
+  profileImage: "/profile/Bholanath_Bala-img.jpg",
   resume: "/resume/Bholanath_Bala_Resume.pdf",
   ac_cv: "/resume/Bholanath_Bala_Academic_CV.pdf",
 
